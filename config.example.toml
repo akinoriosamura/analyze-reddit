@@ -1,0 +1,7 @@
+[reddit]
+subreddits = ["dataisbeautiful", "japan", "AskHistorians"]
+posts_per_subreddit = 25
+comments_per_post = 20
+
+[storage]
+database_path = "./reddit_analytics.db"

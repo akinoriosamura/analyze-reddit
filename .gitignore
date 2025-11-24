@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+reddit_analytics.db
+.notebooks-cache/
+.ipynb_checkpoints/
+artifacts/
+notebooks/.ipynb_checkpoints/
